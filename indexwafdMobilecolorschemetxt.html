@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaFd Bank Sandbox Staging</title>
+    <style>
+        :root {
+            --wafd-blue: #004990;
+            --wafd-green: #78BE20;
+            --wafd-gray: #F4F4F4;
+            --wafd-light-gray: #E6E6E6;
+            --wafd-white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--wafd-gray);
+            color: #333;
+        }
+
+        header {
+            background-color: var(--wafd-blue);
+            color: var(--wafd-white);
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        main {
+            padding: 2rem;
+        }
+
+        h1, h2 {
+            color: var(--wafd-blue);
+            margin-top: 0;
+        }
+
+        .service-links {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .service-links li {
+            margin: 1rem 0;
+        }
+
+        .service-links a {
+            color: var(--wafd-blue);
+            text-decoration: none;
+            font-weight: bold;
+            display: block;
+            padding: 0.75rem;
+            background-color: var(--wafd-white);
+            border: 2px solid var(--wafd-green);
+            border-radius: 5px;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-links a:hover {
+            background-color: var(--wafd-light-gray);
+            border-color: var(--wafd-blue);
+        }
+
+        footer {
+            background-color: var(--wafd-light-gray);
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 1rem;
+            }
+
+            .service-links a {
+                font-size: 1rem;
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WaFd Bank Sandbox Staging Environment</h1>
+        <p>Powered by WaFd Walt</p>
+    </header>
+    <main>
+        <h2>Available Services</h2>
+        <ul class="service-links">
+            <li><a href="https://www.wafdbank.com/personal-banking/mobile-banking-app/zelle" target="_blank">Zelle at WaFd Bank</a></li>
+            <li><a href="https://wafd.my.site.com/nPortal__PortalLogin" target="_blank">WaFd Online Banking Login</a></li>
+            <li><a href="https://www.zellepay.com/go/wafd-bank" target="_blank">Zelle Partner Page</a></li>
+            <li><a href="https://online.wafdbank.com/index" target="_blank">WaFd Online Banking Portal</a></li>
+        </ul>
+    </main>
+    <footer>
+        &copy; 2025 WaFd Bank. All rights reserved.
+    </footer>
+</body>
+</html>
